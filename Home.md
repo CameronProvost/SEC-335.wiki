@@ -1,0 +1,3 @@
+SEC-335 Tech Journal
+
+* [[Week 1]]
