@@ -21,3 +21,9 @@ NMAP
 Reflections 
 
 I was struggling to get the nmap one liner to produce results for only the reachable ips so I had to specify for only hosts that are up. 
+
+
+Lab 2.1 port Scanning 2
+
+Scanning a single port 
+* sudo nmap 10.0.5.31 -p 3389
