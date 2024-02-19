@@ -48,3 +48,8 @@ Kali-tweaks -h
 Once in here you need to star SSH Client in the GUI
 * Now we can ssh into the target system using login@hostname then type the password that we cracked.
 From here as part of the assignment to prove we were there we just had to cat user-flag.txt which proves we are in the system.
+
+**Part 6 - Root Compromise**
+* For this part we followed this video https://drive.google.com/file/d/1rL563a9SiLq6sJI33svS3hU2GoTGaoh4/view
+
+**Reflection**
