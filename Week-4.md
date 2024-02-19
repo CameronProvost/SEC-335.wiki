@@ -1,10 +1,11 @@
-Part 1 - Active Recon
-Scan of ports that are being used by target
+**Part 1 - Active Recon**
+*Scan of ports that are being used by target
 sudo nmap 10.0.5.23 --top-ports 100
 Now that we have found the ports open we want to get more information on them
 sudo nmap 10.0.5.23 -p 22,83 -A
 This gave us the versions of the two services exposed by cupcake
-Part 2 Dealing with Targets and Scans
+
+**Part 2 Dealing with Targets and Scans**
 Install nmaptocsv
 sudo apt update
 sudo apt install python3-pip
@@ -12,9 +13,11 @@ sudo pip install nmaptocsv
 This is the video we followed
 [Demo Video](https://drive.google.com/file/d/1KbtF767jcQyxHQ86xMZLfo7HRqTY8898/view)
 This will be able to show you how to export a googlesheet of nmap scan data against cupcake it is a lot easier to look at
-Part 3 Vulnerability Detection
+
+**Part 3 Vulnerability Detection**
 For this part we just looked more into what those nmap scans showed up what application and version these ports were running and known vulnerabilities to these ports. We found shell shock vulnerabilitie where we can run commands through this system without actually being in the system.
-Part 4 Remote Code Execution Vulnerability
+
+**Part 4 Remote Code Execution Vulnerability**
 *Now using shellshock we are going to try and extract multiple things
 
 whoami
