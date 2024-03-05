@@ -49,6 +49,7 @@ unshadow etc_passwd.txt etc_shadow.txt > unshadowed.txt
 * Deliverable 6. Crack at least one of the hashes using hashcat and show the result in a screenshot similar to the one below:
 
 
+![6 1 d 6](https://github.com/CameronProvost/SEC-335/assets/89947377/1babd2d1-4d24-4d66-9135-f4c58cf48c02)
 
 
 * Deliverable 7. Start a text or csv or markdown file similar to the one below. Include your successful guesses from Week 5 as well as the cracks from this week. We will need this data in our future adventures. A listing or screenshot of all your acquired passwords. This type of material is normally called "loot" in hacker parlance. Documenting uncracked hashes is also a great idea. You may have better luck cracking them as you learn more about your target or decide to crack on a real workstation instead of a kali vm.
