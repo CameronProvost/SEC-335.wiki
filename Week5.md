@@ -50,6 +50,9 @@ I was able to find 10.0.5.21/admin through using the dirb command on the server.
 * Deliverable 6. Submit screenshots of your tool of choice reporting successful ssh password guesses of at least 3 member's linux accounts.
 
 
+![5 1 d 6 1](https://github.com/CameronProvost/SEC-335/assets/89947377/79569f48-e1a6-410f-a427-1fbde13d476d)
+![5 1 d6 ](https://github.com/CameronProvost/SEC-335/assets/89947377/88e0c1e8-30a7-4c52-b294-6070ef01cf31)
+![5 1 d 6 2](https://github.com/CameronProvost/SEC-335/assets/89947377/a5d592a0-b6ab-4007-a12f-464ba5340b8e)
 
 
 
