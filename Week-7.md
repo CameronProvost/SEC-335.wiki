@@ -62,6 +62,8 @@ I found an mysql user and a user called peregrin.took and after reading more abo
 
 
 **Deliverable 9. The credentials you've found are not terribly useful by themselves, you will need to use advanced hash cracking techniques to get what you need. There are very few references on how to get this done, but the following [linkLinks to an external site.](https://forum.hashkiller.io/index.php?threads/25-reward-need-help-in-formatting-modifying-mediawiki-pbkdf2-sha512-hashes.32787/) might push you in the right direction.**
+![7 1 9 1](https://github.com/CameronProvost/SEC-335/assets/89947377/ca79a99d-dc2f-4a72-a896-82c80c4fd7b1)
+
 ![7 1 9 2](https://github.com/CameronProvost/SEC-335/assets/89947377/41dbc1b6-54aa-48db-b07d-344ea43eb571)
 
 **Reflection**
