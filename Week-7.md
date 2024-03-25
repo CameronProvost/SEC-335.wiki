@@ -18,6 +18,8 @@
 **Deliverable 3. Have you found any of the services particularly interesting? Please explain using annotated screenshots and brief captions or descriptions.**
 
 
+FTP allows me to log in using anonymous with no password and upload my files. 
+
 **Deliverable 4. Upload a test file (give it a distinctive Safe for Work name) and provide proof that you've done so in the form of screenshots of commands and output.**
 ![7 1 4](https://github.com/CameronProvost/SEC-335/assets/89947377/1b95063c-9fe8-428b-b4a4-df231286c222)
 
@@ -39,7 +41,7 @@
 
 
 
-**Deliverable 6. What did you find and how did you find it?  Can you leverage this data to your advantage?  **
+**Deliverable 6. What did you find and how did you find it?  Can you leverage this data to your advantage?**
 
 I found an mysql user and a user called peregrin.took and after reading more about mediawiki found to look for user information and passwords in a file called LocalSettings.php.From this file I found the password 1Tookie.
 
