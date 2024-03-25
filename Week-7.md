@@ -61,3 +61,10 @@ I found an mysql user and a user called peregrin.took and after reading more abo
 ![7 1 8](https://github.com/CameronProvost/SEC-335/assets/89947377/da43bc36-68cb-47c3-a3ab-8ce87ea222b8)
 
 
+**Deliverable 9. The credentials you've found are not terribly useful by themselves, you will need to use advanced hash cracking techniques to get what you need. There are very few references on how to get this done, but the following [linkLinks to an external site.](https://forum.hashkiller.io/index.php?threads/25-reward-need-help-in-formatting-modifying-mediawiki-pbkdf2-sha512-hashes.32787/) might push you in the right direction.**
+![7 1 9 2](https://github.com/CameronProvost/SEC-335/assets/89947377/41dbc1b6-54aa-48db-b07d-344ea43eb571)
+
+**Reflection**
+
+This lab made it clear the dangers of unsecure system configuration settings and password security as I was able to exploit a misconfigured ftp system and find root access. The system admin made mistakes allowing for anonymous FTP logins and not disabling this. Also allowing for root SSH access which allows attackers access and a way to test passwords. 
+
