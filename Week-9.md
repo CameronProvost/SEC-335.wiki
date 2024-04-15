@@ -54,3 +54,6 @@ Then navigate to the gloin directory and find the User Flag
 **●    How might the vulnerabilities be mitigated by the systems administrator and developer?**
 
 The system administrator made mistakes in how the server was set up allowing for SQL attacks. They also allowed password information to be publicly viewed which is what allowed me to access the server. 
+
+**●    Reflection**
+The lab went surprisingly easy as I was able to find the password hash quickly which allowed me access into the system. From there is was only a matter of finding the flags and navigating through the system to find the correct flags for the user. 
