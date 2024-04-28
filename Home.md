@@ -12,4 +12,4 @@ SEC-335 Tech Journal
 * [[Week 9]]
 * [[Week 10]]
 
-*[[NMAP]]
+* [[NMAP]]
