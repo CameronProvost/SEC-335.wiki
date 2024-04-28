@@ -2,6 +2,7 @@ SEC-335 Tech Journal
 
 * [[Week 1]]
 * [[Week 2]]
+* [[2.2]]
 * [[Week 3]]
 * [[Week 4]]
 * [[Week5]]
