@@ -1,4 +1,5 @@
 Deliverable 1.  A screenshot showing your session information from your foothold session and optionally, a screenshot showing your root shell.
+
 ![11 1 6](https://github.com/CameronProvost/SEC-335/assets/89947377/bc75e367-4d22-480c-ac6b-32f39d627f2e)
 ![11 1 5](https://github.com/CameronProvost/SEC-335/assets/89947377/f0d91d54-d9b6-465d-9308-1bc821a2866e)
 
