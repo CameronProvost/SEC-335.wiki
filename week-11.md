@@ -28,6 +28,7 @@ Then run the exploit and access the shell on Nancurinir.
 
 
 Now with access to the target’s shell I used a python command to make the shell interactive which will allow me to find the root flag. Through the shell I used Gandalf's password because from the last lab I know that he has root access. Once into gandalf's account I can escalate to root and cat the flag. 
+
 ![11 1 4](https://github.com/CameronProvost/SEC-335/assets/89947377/2df79006-4df8-4268-bc12-a582f32fa6c0)
 
 
